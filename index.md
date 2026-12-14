@@ -48,9 +48,9 @@ João Correia is an Assistant Professor at the [Faculty of Engineering of the Un
 
 - *Generative Antimicrobial Peptide Design via Quality-Diversity Optimization*, Carina Ferreira, M.Sc. in Bioinformatics, University of Minho (2026–2027, ongoing)
 - *Multiobjective optimization of chemical compounds with generative artificial intelligence with applications in the food industry*, Catarina Gomes, M.Sc. in Bioinformatics, University of Minho (2025–present, ongoing)
-- *A machine learning-based approach to improving CD4 T-cell epitope immunogenicity prediction*, Carolina Madaleno, M.Sc. in Data Science and Engineering, University of Porto (2025–2026)
-- *Enhancing explainability in machine and deep learning models for molecular activity prediction*, Ricardo Oliveira, M.Sc. in Bioinformatics, University of Minho (2024–2025)
-- *Developing an automated machine and deep learning framework for protein classification*, Guilherme Sousa, M.Sc. in Bioinformatics, University of Minho (2023–2024)
+- *[A machine learning-based approach to improving CD4 T-cell epitope immunogenicity prediction](https://repositorio-aberto.up.pt/items/424efa58-86b9-4d29-811a-cb292bc91e05)*, Carolina Madaleno, M.Sc. in Data Science and Engineering, University of Porto (2025–2026)
+- *[Enhancing explainability in machine and deep learning models for molecular activity prediction](https://repositorium.uminho.pt/entities/publication/0d4ee269-c160-4929-9b42-f692bf1cf2bd)*, Ricardo Oliveira, M.Sc. in Bioinformatics, University of Minho (2024–2025)
+- *[Developing an automated machine and deep learning framework for protein classification](https://repositorium.uminho.pt/entities/publication/4082ebcf-0dd9-47be-8fb2-90b3618abce1)*, Guilherme Sousa, M.Sc. in Bioinformatics, University of Minho (2023–2024)
 - *[Development of a machine learning-based application to predict the toxicity of chemical compounds](https://repositorium.uminho.pt/entities/publication/d8d4d721-0658-4186-b569-bb75f40a321c)*, Diogo Rebelo, M.Sc. in Informatics Engineering, University of Minho (2023–2024)
 - *[Development of a software application based on deep learning to predict drug sensitivity of cancer cell lines](https://repositorium.sdum.uminho.pt/handle/1822/92830)*, Leonardo Marreiros, M.Sc. in Informatics Engineering, University of Minho (2022–2023)
 - *[Development of deep learning-based tools for the design of new compounds with desired biological activities](https://repositorium.uminho.pt/handle/1822/81330)*, Tiago Sousa, M.Sc. in Bioinformatics, University of Minho (2019–2020)
